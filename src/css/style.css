@@ -1,0 +1,40 @@
+html {
+    font-family: 'Public Sans', sans-serif;
+}
+
+.paint-list {
+    display: flex;
+    min-height: 100vh;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}    
+
+.paint-list .paint {
+    width: 335px;
+    height: 431px;
+    position: relative;
+}
+
+.paint-list .paint img {
+    width: 100%;
+}
+
+.paint-info {
+    position: absolute;
+    color: #fff;
+    bottom: 40px;
+    left: 20px;
+}
+
+.title {
+    font-weight: 700;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-weight: 300;
+    font-size: 17px;
+}
